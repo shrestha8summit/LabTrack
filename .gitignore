@@ -1,0 +1,20 @@
+# Live secrets & environment-specific configuration
+config.ini
+server/auth.json
+
+# Server database & runtime files
+server/*.db
+server/*.db-journal
+server/*.db-wal
+
+# Agent runtime outputs & bundled installers
+agent/identity.json
+agent/results/
+agent/*.log
+agent/python-installer.exe
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
